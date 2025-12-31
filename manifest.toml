@@ -19,7 +19,7 @@ admindoc = "https://starterhelp.orangehrm.com/hc/en-us/articles/5295915003666-Or
 code = "https://github.com/orangehrm/orangehrm"
 
 [integration]
-yunohost = ">= 12.0.9"
+yunohost = ">= 12.1.38"
 helpers_version = "2.1"
 architectures = "all"
 multi_instance = true
